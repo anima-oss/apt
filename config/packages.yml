@@ -24,3 +24,11 @@ packages:
     version: "1.0.0"
     architecture: amd64
     enabled: true
+
+  - package: anilang
+    repository: marrionesa/ANILang
+    tag: v0.1.0
+    asset: anilang_0.1.0_amd64.deb
+    version: "0.1.0"
+    architecture: amd64
+    enabled: true

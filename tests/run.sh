@@ -50,7 +50,7 @@ for item in packages:
     assert item["architecture"] in ("amd64", "all")
     assert isinstance(item["enabled"], bool)
 
-assert set(names) == {"anima-control", "anima-booter"}
+assert set(names) == {"anima-control", "anima-booter", "anima-system-suite", "anilang"}
 print("PASS: package catalog")
 PYTHON
 

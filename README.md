@@ -72,25 +72,27 @@ Install individual applications:
 sudo apt install anima-control
 sudo apt install anima-booter
 sudo apt install anima-system-suite
+sudo apt install anilang
 ```
 
 Or install all applications:
 
 ```bash
-sudo apt install anima-control anima-booter anima-system-suite
+sudo apt install anima-control anima-booter anima-system-suite anilang
 ```
 
 Once the repository is configured, APT handles package downloads, installation and subsequent upgrades through the standard package manager.
 
 ## Available packages
 
-The repository currently publishes **3 packages**:
+The repository currently publishes **4 packages**:
 
 | Debian package | Application | Version | Architecture | Description |
 |---|---|---:|---|---|
 | `anima-control` | ANIMA Control Center | `0.1.0` | `amd64` | Management tools for the AnimaOS desktop environment |
 | `anima-booter` | AnimaBooter | `0.1.0` | `amd64` | Cross-platform USB imaging utility with verification and destructive-safety features |
 | `anima-system-suite` | ANIMA System Suite | `1.0.0` | `amd64` | Linux system performance monitoring, hardware diagnostics, cooling management and OS optimization |
+| `anilang` | ANILang | `0.1.0` | `amd64` | Native programming language and runtime ecosystem with compiler, bytecode VM, CLI and HTTP server |
 
 ### `anima-control`
 
@@ -174,6 +176,23 @@ Install:
 
 ```bash
 sudo apt install anima-system-suite
+```
+
+### `anilang` — ANILang
+
+ANILang is a native programming language and runtime ecosystem with its own
+compiler, bytecode VM, CLI and HTTP server. The APT package is downloaded from
+the official upstream GitHub Release and installed as `/usr/bin/anilang`.
+
+Official project and release:
+
+- [ANILang source repository](https://github.com/marrionesa/ANILang)
+- [ANILang v0.1.0 release](https://github.com/marrionesa/ANILang/releases/tag/v0.1.0)
+
+Install:
+
+```bash
+sudo apt install anilang
 ```
 
 ## How package publication works
